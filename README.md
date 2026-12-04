@@ -205,7 +205,8 @@ Acredito no potencial da tecnologia para transformar dados em conhecimento e pro
     </td>
   </tr>
 </table>
----
+
+
 
 ## 📚 Atualmente estudando e desenvolvendo
 
